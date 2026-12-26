@@ -1,7 +1,7 @@
-# Byte Golf: reverse every line in Node 22
+# bytegolf
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--hazel--marten--61--8892--byte--golf--reverse--every--line--d1a742f9-blue)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9)
-[![GitHub](https://img.shields.io/badge/GitHub-naiputrisan%2Fbytegolf--1225-black)](https://github.com/naiputrisan/bytegolf-1225)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9) [![](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9/naiputrisan/bytegolf-1225/rank.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9) [![](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9/naiputrisan/bytegolf-1225/reward.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9)
 
-Smallest Node 22 program reversing every line of its input by code points.
+Reverses each stdin line by code point, preserving line order and trailing newline.
+
+Run: `node main.ts < input.txt`

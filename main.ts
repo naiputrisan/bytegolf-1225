@@ -1,7 +1,1 @@
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
-const input = process.env.MAKEFUN_INPUT_DIR || '/input';
-const output = process.env.MAKEFUN_OUTPUT_DIR || '/output';
-const [name] = readdirSync(input);
-const lines = readFileSync(input + '/' + name, 'utf8').split('\n');
-if (!lines[lines.length - 1]) lines.pop();
-writeFileSync(output + '/' + name.slice(0, -2) + 'out', lines.map((line) => [...line].reverse().join('') + '\n').join(''));
+import f from'fs';process.stdout.end(`${f.readFileSync(0)}`.replace(/[^\n]+/g,l=>[...l].reverse().join``))
